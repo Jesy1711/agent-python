@@ -1,0 +1,17 @@
+# Environnement
+.env
+venv/
+ven/
+__pycache__/
+*.pyc
+
+# Base de données
+*.db
+*.sqlite
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
